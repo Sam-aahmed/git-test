@@ -1,0 +1,54 @@
+.colorside{
+    background-color: rgb(31, 31, 102);
+    color: white;
+}
+.absec{
+    color:white;
+    padding-top: 150px;
+    background-color: rgb(66, 189, 178);
+    /* width: 100%;
+    height:100% */
+    padding-bottom: 230px;
+    
+}
+.allin{
+    padding-bottom: 150px;
+    background-color: #2C3E50;
+    color: white;
+    padding-top: 70px;
+}
+.inhome{
+    background:  #2EBC9C ;
+}
+.photo{
+    width: 250px;
+}
+.sec{
+   padding-left: 200px;
+}
+.navbar{
+    background-color: #2C3E50;
+}
+.loweerside{
+    background-color: #1b2631;
+    color:white;
+}
+.icons li i{
+    border:1px solid white;
+}
+.third{
+    padding-left: 70px;
+}
+.where{
+    width: 100px;
+}
+.nav-link{
+    color: white;
+}
+.form-control{
+    box-shadow: none;
+}
+.button{
+   background-color:  #2EBC9C;
+   color:white;
+}
